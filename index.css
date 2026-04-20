@@ -1,0 +1,55 @@
+:root {
+    --secondary-color: white;
+    --primary-color: grey;
+    --tertiary-color: blue;
+    --horizontal-padding: 20px;
+}
+
+
+
+.navanchor {
+    padding-left: var(--horizontal-padding);
+    padding-right: var(--horizontal-padding);
+    display: flex;
+    justify-content: space-between;
+    font-size: 30px;
+    align-items: center;
+    padding-bottom: 15px;
+    padding-top: 15px;
+    background-color: darkslategray;
+}
+
+.navanchor>div>img {
+    object-fit: cover;
+    width: 60px;
+    height: 60px;
+    border-radius: 100%;
+    margin: 0;
+}
+
+.navanchor>div {
+    display: flex;
+}
+
+.navanchor>div>h1 {
+    font-size: 36px;
+    font-weight: bold;
+    font-family: popins;
+    margin: 0;
+    margin: 0;
+
+}
+
+.navanchor>div>a {
+    padding-left: var(--horizontal-padding);
+    padding-right: var(--horizontal-padding);
+    text-decoration: none;
+    color: white;
+}
+
+.navanchor>div>a.hover {
+    padding-left: var(--horizontal-padding);
+    padding-right: var(--horizontal-padding);
+    text-decoration: none;
+    color: chartreuse;
+}
